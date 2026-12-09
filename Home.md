@@ -9,3 +9,6 @@ This project demonstrates Git and GitHub workflows.
 
 1. Clone the repository
 2. Run hello.py
+## More Information
+
+[[Setup Guide]]
